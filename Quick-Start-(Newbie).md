@@ -31,7 +31,7 @@
 | --- | ----------- | ----- |
 |@miven| https://pan.baidu.com/s/1PI-hM3sn5wbeChRryX-RCQ 提取码：2021 | https://www.bilibili.com/video/BV1uh411B7AD/
 
-> 该模型与最新代码有兼容性问题 请查阅 https://github.com/babysor/Realtime-Voice-Clone-Chinese/issues/37 解决
+> 该模型与最新代码有兼容性问题 请查阅 https://github.com/babysor/MockingBird/issues/37 解决
 
 下载完成后，确保 `xxx.pt` 格式的文件放在代码库的 `synthesizer\saved_models`文件夹下，`saved_models`如不存在请新建
 
@@ -44,4 +44,4 @@
 
 ![tool1](imgs/toolbox1.png)
 
-> 遇到任何报错可以在[issue](https://github.com/babysor/Realtime-Voice-Clone-Chinese/issues)中搜索
+> 遇到任何报错可以在[issue](https://github.com/babysor/MockingBird/issues/)中搜索
