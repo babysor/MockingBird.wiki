@@ -36,7 +36,7 @@
 下载完成后，确保 `xxx.pt` 格式的文件放在代码库的 `synthesizer\saved_models`文件夹下，`saved_models`如不存在请新建
 
 # 运行demo_toolbox
-在代码库路径下，运行 `python demo_toolbox.py` 尝试使用工具箱, 由于没有下载任何数据集，这里的功能比较简单：
+在代码库路径下，运行 `python demo_toolbox.py -d .\samples` 尝试使用工具箱, 由于没有下载任何数据集，这里的功能比较简单：
 1. 确保界面左边中间的 `synthesizer` 选择了上一步中 `xxx.pt` 文件对应的模型。
 2. 点击`Record`录入你的5秒语音
 3. 输入任意文字
