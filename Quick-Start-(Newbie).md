@@ -8,7 +8,7 @@
 * 安装Anacodna， Python 3.8 或更高，参考[中文教程](https://zhuanlan.zhihu.com/p/348120084)，在Anaconda中创建并切换到独立虚拟环境后，进行以下步骤。
 
 * 安装 PyTorch， 直接[官网下载](https://pytorch.org/get-started/locally/)。如果GPU不支持CUDA，请默认选择。
-> 验证本步骤是否成功：在系统任意路径下运行python，进入交互式编程界面后输入 `improt torch;`, 回车， `torch.cuda.is_available()`, 回车。如果都是成功的话，可以进行下一步。
+> 验证本步骤是否成功：在系统任意路径下运行python，进入交互式编程界面后输入 `import torch;`, 回车， `torch.cuda.is_available()`, 回车。如果都是成功的话，可以进行下一步。
 
 ![torch1](imgs/torch1.png)
 
