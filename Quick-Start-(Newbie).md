@@ -44,4 +44,6 @@
 
 ![tool1](imgs/toolbox1.png)
 
+使用技巧参考：https://zhuanlan.zhihu.com/p/425692267
+
 > 遇到任何报错可以在[issue](https://github.com/babysor/MockingBird/issues/)中搜索
